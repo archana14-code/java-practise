@@ -25,7 +25,7 @@ class MobilePhone{
         System.out.println("Price: " + price);
     }
 }
-public class Main{
+public class MobilePhoneTest{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         MobilePhone m = new MobilePhone();
