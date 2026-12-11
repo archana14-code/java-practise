@@ -24,7 +24,7 @@ class Student{
         System.out.println("Roll Number: " + rollNumber);
     }
 }
-public class Main{
+class StudentTest{
     public static void main(String[] args){
         Student s = new Student();
         s.displayDetails();
